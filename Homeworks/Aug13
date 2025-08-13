@@ -1,0 +1,14 @@
+1. Single Page Application (SPA)
+A Single Page Application is a web app that loads a single HTML page and dynamically updates its content using JavaScript without requiring full page reloads. Instead of fetching new pages from the server for every interaction, SPAs load data via APIs and update the view in place, resulting in faster navigation and a smoother, app-like user experience.
+
+2. Client-Side Rendering (CSR) vs Server-Side Rendering (SSR)
+Client-Side Rendering means the browser downloads a bare HTML shell and renders the content using JavaScript, while Server-Side Rendering sends a fully rendered HTML page from the server. CSR offers faster subsequent navigation and less server load but may have slower initial load times and poorer SEO. SSR provides better initial load performance and SEO friendliness but can put more strain on the server and may cause full-page refreshes for navigation unless enhanced with hydration.
+
+3. Routing and Its Need
+Routing in web applications is the process of determining which view or page to display based on the current URL. It allows users to navigate between different parts of the application without reloading the page, making the app feel faster and more interactive. Without routing, managing navigation in a large application would be chaotic and break the seamless experience users expect.
+
+4. Difference Between History and Location Objects
+In web navigation, the history object manages session history, letting you programmatically move forward, backward, or push new entries to the browser’s navigation stack. The location object represents the current URL, including properties like pathname, search parameters, and hash, allowing you to read or modify the active page’s address.
+
+5. Mechanism of React Router
+React Router works by intercepting browser navigation events and using JavaScript to update the UI without a full reload. It listens to changes in the history stack and matches the current location against defined route paths, rendering the appropriate components. This keeps the app’s state intact while enabling smooth, SPA-style navigation.
